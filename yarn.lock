@@ -654,10 +654,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@oursprivacy/cdp-sdk@npm:1.0.12":
-  version: 1.0.12
-  resolution: "@oursprivacy/cdp-sdk@npm:1.0.12"
-  checksum: 10c0/0f740698da686602ebe161600131ada6e013d5811770cc36f3e8f9dbf7ab1acbe778b8e5be2505ffe46a9fa8cf6fae43201b302978d5b39359a6b1f12c6d3e0c
+"@oursprivacy/cdp-sdk@npm:1.0.13":
+  version: 1.0.13
+  resolution: "@oursprivacy/cdp-sdk@npm:1.0.13"
+  checksum: 10c0/477b3555bf825c58e9117bdb4a82ca622f26f766cd8f4249d5415750ac2609aa360067ed0e9b09cd11f1c1b3fa3ed29ed76c4edaef44e3ddacdef330ac6c1a60
   languageName: node
   linkType: hard
 
@@ -1732,7 +1732,7 @@ __metadata:
   resolution: "ours-nextjs-example@workspace:."
   dependencies:
     "@biomejs/biome": "npm:2.6.8"
-    "@oursprivacy/cdp-sdk": "npm:1.0.12"
+    "@oursprivacy/cdp-sdk": "npm:1.0.13"
     "@testing-library/dom": "npm:10.4.2"
     "@testing-library/jest-dom": "npm:7.0.1"
     "@testing-library/react": "npm:16.3.3"
