@@ -13,8 +13,8 @@
 		"lint:fix": "biome check --write ."
 	},
 	"dependencies": {
-		"@oursprivacy/cdp-sdk": "1.2.1",
-		"next": "16.5.1",
+		"@oursprivacy/cdp-sdk": "1.2.2",
+		"next": "16.5.3",
 		"react": "19.3.1",
 		"react-dom": "19.3.1"
 	},
@@ -31,7 +31,7 @@
 		"@vitest/coverage-v8": "5.1.2",
 		"jsdom": "31.3.0",
 		"typescript": "6.0.3",
-		"vite": "8.4.3",
+		"vite": "8.4.5",
 		"vitest": "5.1.2"
 	},
 	"packageManager": "yarn@4.19.0"
